@@ -1,5 +1,10 @@
+import sys
 
-D = open("input.txt", "r").read().strip()
+if len(sys.argv) == 0:
+    print("No args found!\nUsage: pyhton3 day.py «input file»")
+    sys.exit()
+
+D = open(sys.argv[0], "r").read().strip()
 L = D.split("\n")
 
 
